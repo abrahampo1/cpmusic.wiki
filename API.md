@@ -1,1 +1,1 @@
-Bienvenido a la wiki de CPMusic, redactada por Abraham Leiro Fernandez.
+Uso y desarrollo con el API de CPMusic.
